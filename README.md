@@ -1,1 +1,1 @@
-﻿# AI1308 Hello Repository
+﻿# AI1308 Hello
